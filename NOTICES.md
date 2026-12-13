@@ -2,7 +2,21 @@
 
 Kage Player is free to download, install and use. The original application code and artwork are proprietary. This public repository does not grant a license to redistribute the proprietary code or use the branding to imply endorsement. Prior grants, third-party licenses and rights under applicable law remain unaffected.
 
-## Android 1.0.0-rc.1 (build 3)
+## Android 1.0.0-rc.2 (build 7)
+
+[Release and downloads](https://github.com/kageplayer/kageplayer/releases/tag/v1.0.0-rc.2) · [Written offer](https://github.com/kageplayer/kageplayer/releases/download/v1.0.0-rc.2/NOTICE.txt)
+
+This build uses Kage FFmpeg 1.5.0 with AndroidX Media3 1.5.0 and FFmpeg under [LGPL 2.1 or later](https://spdx.org/licenses/LGPL-2.1-only.html). Copyright belongs to the FFmpeg developers and individual contributors. See **Settings → About → Open source licenses** for the license texts, additional notices and application terms.
+
+For at least three years from the date you receive your copy, we offer the complete machine-readable materials specified in LGPL 2.1 section 6(a) for that version free of charge. These include the corresponding FFmpeg source, modifications, object code and scripts needed for relinking. You may modify the combined application for your own use and reverse engineer it to debug those modifications.
+
+[Request LGPL materials](https://github.com/kageplayer/kageplayer/issues/new?template=lgpl_materials.yml) or [open an issue](https://github.com/kageplayer/kageplayer/issues/new) mentioning “LGPL materials” and your Kage Player version. No proof of download is required. Issues are public. Leave out personal details, credentials, logs and media.
+
+GitHub’s automatic source archives contain the files of this public repository. Use the request link above for the materials covered by the offer.
+
+## Historical Android 1.0.0-rc.1 (build 3)
+
+The RC1 release and download attachments have been removed. The following references apply only to that older build.
 
 The original APK includes AndroidX Media3, Compose, Kotlin, kotlinx.coroutines, kotlinx.serialization, OkHttp, Okio and Coil. These projects use the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0).
 

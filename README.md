@@ -1,6 +1,8 @@
 ![Kage Player — A free Android player for your own Emby or Jellyfin server](assets/kage-player.png)
 
-**Kage Player 1.0.0-rc.1 is a test release.** Distribution of the bundled audio decoder is under license review. See [Releases](https://github.com/kageplayer/kageplayer/releases) for current availability.
+**[Kage Player 1.0.0-rc.2](https://github.com/kageplayer/kageplayer/releases/tag/v1.0.0-rc.2)** is the current Android prerelease (build 7).
+
+[Download the signed APK](https://github.com/kageplayer/kageplayer/releases/download/v1.0.0-rc.2/kage-player-v1.0.0-rc.2.apk) · [SHA-256 checksums](https://github.com/kageplayer/kageplayer/releases/download/v1.0.0-rc.2/checksums.txt) · [License notice and written offer](https://github.com/kageplayer/kageplayer/releases/download/v1.0.0-rc.2/NOTICE.txt)
 
 Kage Player is a free, closed-source video player for Android. Connect to your own **Emby or Jellyfin server** to watch your library. Kage Player includes no media, shows no ads and requires no separate Kage account.
 
@@ -23,6 +25,8 @@ The interface supports English, 简体中文, 繁體中文, 日本語, Español 
 Kage Player is free to use. Its original application code is closed source.
 The source archives GitHub generates here contain this public repository's files.
 They do not contain the Android application source.
+
+Kage Player uses FFmpeg under LGPL 2.1 or later. [Request the matching source and relinking materials free of charge](https://github.com/kageplayer/kageplayer/issues/new?template=lgpl_materials.yml). Include your Kage Player version. The written offer is valid for at least three years from receipt of your copy.
 
 Third-party licenses and any rights previously granted remain in effect.
 See [software and third-party notices](NOTICES.md) for details.

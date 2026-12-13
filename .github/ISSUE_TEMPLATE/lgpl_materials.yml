@@ -1,0 +1,15 @@
+name: Request LGPL materials
+description: Request the matching FFmpeg source and relinking materials free of charge.
+title: "[LGPL materials] Kage Player"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues are public. Please leave out personal details, credentials, logs and media.
+        No proof of download is needed.
+  - type: input
+    id: version
+    attributes:
+      label: Kage Player version
+      description: Enter the version from Settings → About, or the APK filename if available.
+      placeholder: "1.0.0-rc.2"
