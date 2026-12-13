@@ -1,0 +1,43 @@
+name: Feature request
+description: Suggest an improvement to Kage Player.
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This request will be public.** [Search existing issues](https://github.com/kageplayer/kageplayer/issues?q=is%3Aissue) first.
+        Leave out private media, server addresses, credentials and identifying information.
+  - type: textarea
+    id: goal
+    attributes:
+      label: What are you trying to do?
+      placeholder: "Example: I want to change subtitles without leaving playback."
+    validations:
+      required: true
+  - type: input
+    id: controls
+    attributes:
+      label: Which device and controls do you use?
+      placeholder: "Example: Fire TV with a remote"
+    validations:
+      required: true
+  - type: textarea
+    id: obstacle
+    attributes:
+      label: What gets in the way today?
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What would a good result look like?
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy check
+      options:
+        - label: I removed sensitive information from my request and any attachments.
+          required: true

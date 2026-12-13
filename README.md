@@ -1,2 +1,32 @@
-# kageplayer
-Kage Player for Emby and Jellyfin · Downloads and issue tracking
+![Kage Player — A free Android player for your own Emby or Jellyfin server](assets/kage-player.png)
+
+**Kage Player is in testing. There is no public APK yet.** When a build is available, you’ll find it on [GitHub Releases](https://github.com/kageplayer/kageplayer/releases).
+
+Kage Player is a free, closed-source video player for Android. Connect to your own **Emby or Jellyfin server** to watch your library. Kage Player includes no media, shows no ads and requires no separate Kage account.
+
+## Watching on TV or a phone
+
+- Browse with a remote, open a title and return to the same poster.
+- Resume an episode from Continue Watching.
+- Choose the source, audio track and subtitles together, then press OK once.
+- On an Android phone, swipe through your library in landscape.
+
+## What you need
+
+- An Android TV, Android TV box, Android-based Fire TV or Android phone with an ARM processor and Android 8.0 or later. Tablets haven’t been tested.
+- Access to your Emby or Jellyfin server and your sign-in details. Enter those details only in the player.
+
+The interface supports English, 简体中文, 繁體中文, 日本語, Español and Deutsch.
+
+## Feedback
+
+This repository hosts releases and tracks feedback. The application source code is private.
+
+[Search existing issues](https://github.com/kageplayer/kageplayer/issues?q=is%3Aissue) first. If someone has reported the same problem, add your findings there.
+
+| What would you like to do? | What helps |
+| --- | --- |
+| [Report a bug](https://github.com/kageplayer/kageplayer/issues/new?template=bug_report.yml) | Include your device, app version and steps to reproduce. |
+| [Request a feature](https://github.com/kageplayer/kageplayer/issues/new?template=feature_request.yml) | Describe what you were trying to do and where you got stuck. |
+
+**Issues are public.** Sign in to GitHub to post. Remove server addresses, credentials, device identifiers, private media details and raw logs. Avoid posting sensitive security details in public issues.
