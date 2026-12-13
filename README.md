@@ -1,6 +1,6 @@
 ![Kage Player — A free Android player for your own Emby or Jellyfin server](assets/kage-player.png)
 
-**Kage Player is in testing. There is no public APK yet.** When a build is available, you’ll find it on [GitHub Releases](https://github.com/kageplayer/kageplayer/releases).
+**Kage Player 1.0.0-rc.1 is a test release.** Distribution of the bundled audio decoder is under license review. See [Releases](https://github.com/kageplayer/kageplayer/releases) for current availability.
 
 Kage Player is a free, closed-source video player for Android. Connect to your own **Emby or Jellyfin server** to watch your library. Kage Player includes no media, shows no ads and requires no separate Kage account.
 
@@ -17,6 +17,15 @@ Kage Player is a free, closed-source video player for Android. Connect to your o
 - Access to your Emby or Jellyfin server and your sign-in details. Enter those details only in the player.
 
 The interface supports English, 简体中文, 繁體中文, 日本語, Español and Deutsch.
+
+## Software and licensing
+
+Kage Player is free to use. Its original application code is closed source.
+The source archives GitHub generates here contain this public repository's files.
+They do not contain the Android application source.
+
+Third-party licenses and any rights previously granted remain in effect.
+See [software and third-party notices](NOTICES.md) for details.
 
 ## Feedback
 
