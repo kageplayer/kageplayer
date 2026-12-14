@@ -12,4 +12,4 @@ body:
     attributes:
       label: Kage Player version
       description: Enter the version from Settings → About, or the APK filename if available.
-      placeholder: "1.0.0-rc.2"
+      placeholder: "1.0.0-rc.3"

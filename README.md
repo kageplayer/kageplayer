@@ -1,8 +1,10 @@
 ![Kage Player — A free Android player for your own Emby or Jellyfin server](assets/kage-player.png)
 
-**[Kage Player 1.0.0-rc.2](https://github.com/kageplayer/kageplayer/releases/tag/v1.0.0-rc.2)** is the current Android prerelease (build 7).
+**[Kage Player 1.0.0-rc.3](https://github.com/kageplayer/kageplayer/releases/tag/v1.0.0-rc.3)** is the current Android prerelease (build 8).
 
-[Download the signed APK](https://github.com/kageplayer/kageplayer/releases/download/v1.0.0-rc.2/kage-player-v1.0.0-rc.2.apk) · [SHA-256 checksums](https://github.com/kageplayer/kageplayer/releases/download/v1.0.0-rc.2/checksums.txt) · [License notice and written offer](https://github.com/kageplayer/kageplayer/releases/download/v1.0.0-rc.2/NOTICE.txt)
+[Download the signed APK](https://github.com/kageplayer/kageplayer/releases/download/v1.0.0-rc.3/kage-player-v1.0.0-rc.3.apk) · [SHA-256 checksums](https://github.com/kageplayer/kageplayer/releases/download/v1.0.0-rc.3/checksums.txt) · [License notice and written offer](https://github.com/kageplayer/kageplayer/releases/download/v1.0.0-rc.3/NOTICE.txt)
+
+If you watched on another device, check the position in Continue Watching before resuming. Starting from the library may overwrite newer progress. [RC2 downloads](https://github.com/kageplayer/kageplayer/releases/tag/v1.0.0-rc.2) remain available.
 
 Kage Player is a free, closed-source video player for Android. Connect to your own **Emby or Jellyfin server** to watch your library. Kage Player includes no media, shows no ads and requires no separate Kage account.
 
