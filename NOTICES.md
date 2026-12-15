@@ -2,6 +2,18 @@
 
 Kage Player is free to download, install and use. The original application code and artwork are proprietary. This public repository does not grant a license to redistribute the proprietary code or use the branding to imply endorsement. Prior grants, third-party licenses and rights under applicable law remain unaffected.
 
+## Android 1.0.0-rc.4 (build 9)
+
+[Release and downloads](https://github.com/kageplayer/kageplayer/releases/tag/v1.0.0-rc.4) · [Written offer](https://github.com/kageplayer/kageplayer/releases/download/v1.0.0-rc.4/NOTICE.txt)
+
+This build uses Kage FFmpeg 1.5.0 with AndroidX Media3 1.5.0 and FFmpeg under [LGPL 2.1 or later](https://spdx.org/licenses/LGPL-2.1-only.html). Copyright belongs to the FFmpeg developers and individual contributors. See **Settings → About → Open source licenses** for the license texts, additional notices and application terms.
+
+For at least three years from the date you receive your copy, we offer the complete machine-readable materials specified in LGPL 2.1 section 6(a) for that version free of charge. These include the corresponding FFmpeg source, modifications, object code and scripts needed for relinking. You may modify the combined application for your own use and reverse engineer it to debug those modifications.
+
+[Request LGPL materials](https://github.com/kageplayer/kageplayer/issues/new?template=lgpl_materials.yml) or [open an issue](https://github.com/kageplayer/kageplayer/issues/new) mentioning “LGPL materials” and your Kage Player version. No proof of download is required. Issues are public. Leave out personal details, credentials, logs and media.
+
+GitHub’s automatic source archives contain the files of this public repository. Use the request link above for the materials covered by the offer.
+
 ## Android 1.0.0-rc.3 (build 8)
 
 [Release and downloads](https://github.com/kageplayer/kageplayer/releases/tag/v1.0.0-rc.3) · [Written offer](https://github.com/kageplayer/kageplayer/releases/download/v1.0.0-rc.3/NOTICE.txt)

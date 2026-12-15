@@ -1,16 +1,17 @@
 ![Kage Player — A free Android player for your own Emby or Jellyfin server](assets/kage-player.png)
 
-**[Kage Player 1.0.0-rc.3](https://github.com/kageplayer/kageplayer/releases/tag/v1.0.0-rc.3)** is the current Android prerelease (build 8).
+**[Kage Player 1.0.0-rc.4](https://github.com/kageplayer/kageplayer/releases/tag/v1.0.0-rc.4)** is the current Android prerelease (build 9).
 
-[Download the signed APK](https://github.com/kageplayer/kageplayer/releases/download/v1.0.0-rc.3/kage-player-v1.0.0-rc.3.apk) · [SHA-256 checksums](https://github.com/kageplayer/kageplayer/releases/download/v1.0.0-rc.3/checksums.txt) · [License notice and written offer](https://github.com/kageplayer/kageplayer/releases/download/v1.0.0-rc.3/NOTICE.txt)
+[Download the signed APK](https://github.com/kageplayer/kageplayer/releases/download/v1.0.0-rc.4/kage-player-v1.0.0-rc.4.apk) · [SHA-256 checksums](https://github.com/kageplayer/kageplayer/releases/download/v1.0.0-rc.4/checksums.txt) · [License notice and written offer](https://github.com/kageplayer/kageplayer/releases/download/v1.0.0-rc.4/NOTICE.txt)
 
-If you watched on another device, check the position in Continue Watching before resuming. Starting from the library may overwrite newer progress. [RC2 downloads](https://github.com/kageplayer/kageplayer/releases/tag/v1.0.0-rc.2) remain available.
+If you watched on another device, check the position in Continue Watching before resuming. Starting from the library may overwrite newer progress. [RC3](https://github.com/kageplayer/kageplayer/releases/tag/v1.0.0-rc.3) and [RC2 downloads](https://github.com/kageplayer/kageplayer/releases/tag/v1.0.0-rc.2) remain available.
 
 Kage Player is a free, closed-source video player for Android. Connect to your own **Emby or Jellyfin server** to watch your library. Kage Player includes no media, shows no ads and requires no separate Kage account.
 
 ## Watching on TV or a phone
 
 - Browse with a remote, open a title and return to the same poster.
+- Pin playback information to check frame rate and audio output. Optional experimental 2× interpolation works with compatible SDR video at normal speed and is off by default.
 - Resume an episode from Continue Watching.
 - Choose the source, audio track and subtitles together, then press OK once.
 - On an Android phone, swipe through your library in landscape.
