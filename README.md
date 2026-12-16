@@ -1,10 +1,10 @@
 ![Kage Player — A free Android player for your own Emby or Jellyfin server](assets/kage-player.png)
 
-**[Kage Player 1.0.0-rc.4](https://github.com/kageplayer/kageplayer/releases/tag/v1.0.0-rc.4)** is the current Android prerelease (build 9).
+**[Kage Player 1.0.0-rc.5](https://github.com/kageplayer/kageplayer/releases/tag/v1.0.0-rc.5)** is the current Android prerelease (build 10).
 
-[Download the signed APK](https://github.com/kageplayer/kageplayer/releases/download/v1.0.0-rc.4/kage-player-v1.0.0-rc.4.apk) · [SHA-256 checksums](https://github.com/kageplayer/kageplayer/releases/download/v1.0.0-rc.4/checksums.txt) · [License notice and written offer](https://github.com/kageplayer/kageplayer/releases/download/v1.0.0-rc.4/NOTICE.txt)
+[Download the signed APK](https://github.com/kageplayer/kageplayer/releases/download/v1.0.0-rc.5/kage-player-v1.0.0-rc.5.apk) · [SHA-256 checksums](https://github.com/kageplayer/kageplayer/releases/download/v1.0.0-rc.5/checksums.txt) · [License notice and written offer](https://github.com/kageplayer/kageplayer/releases/download/v1.0.0-rc.5/NOTICE.txt)
 
-If you watched on another device, check the position in Continue Watching before resuming. Starting from the library may overwrite newer progress. [RC3](https://github.com/kageplayer/kageplayer/releases/tag/v1.0.0-rc.3) and [RC2 downloads](https://github.com/kageplayer/kageplayer/releases/tag/v1.0.0-rc.2) remain available.
+If you watched on another device, check the position in Continue Watching before resuming. Starting from the library may overwrite newer progress. [RC4](https://github.com/kageplayer/kageplayer/releases/tag/v1.0.0-rc.4), [RC3](https://github.com/kageplayer/kageplayer/releases/tag/v1.0.0-rc.3) and [RC2 downloads](https://github.com/kageplayer/kageplayer/releases/tag/v1.0.0-rc.2) remain available.
 
 Kage Player is a free, closed-source video player for Android. Connect to your own **Emby or Jellyfin server** to watch your library. Kage Player includes no media, shows no ads and requires no separate Kage account.
 
