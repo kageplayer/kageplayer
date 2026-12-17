@@ -1,17 +1,18 @@
 ![Kage Player — A free Android player for your own Emby or Jellyfin server](assets/kage-player.png)
 
-**[Kage Player 1.0.0-rc.5](https://github.com/kageplayer/kageplayer/releases/tag/v1.0.0-rc.5)** is the current Android prerelease (build 10).
+**[Kage Player 1.0.0-rc.6](https://github.com/kageplayer/kageplayer/releases/tag/v1.0.0-rc.6)** is the current Android prerelease (build 11).
 
-[Download the signed APK](https://github.com/kageplayer/kageplayer/releases/download/v1.0.0-rc.5/kage-player-v1.0.0-rc.5.apk) · [SHA-256 checksums](https://github.com/kageplayer/kageplayer/releases/download/v1.0.0-rc.5/checksums.txt) · [License notice and written offer](https://github.com/kageplayer/kageplayer/releases/download/v1.0.0-rc.5/NOTICE.txt)
+[Download the signed APK](https://github.com/kageplayer/kageplayer/releases/download/v1.0.0-rc.6/kage-player-v1.0.0-rc.6.apk) · [SHA-256 checksums](https://github.com/kageplayer/kageplayer/releases/download/v1.0.0-rc.6/checksums.txt) · [License notice and written offer](https://github.com/kageplayer/kageplayer/releases/download/v1.0.0-rc.6/NOTICE.txt)
 
-If you watched on another device, check the position in Continue Watching before resuming. Starting from the library may overwrite newer progress. [RC4](https://github.com/kageplayer/kageplayer/releases/tag/v1.0.0-rc.4), [RC3](https://github.com/kageplayer/kageplayer/releases/tag/v1.0.0-rc.3) and [RC2 downloads](https://github.com/kageplayer/kageplayer/releases/tag/v1.0.0-rc.2) remain available.
+If you watched on another device, check the position in Continue Watching before resuming. Starting from the library may overwrite newer progress. [RC5](https://github.com/kageplayer/kageplayer/releases/tag/v1.0.0-rc.5), [RC4](https://github.com/kageplayer/kageplayer/releases/tag/v1.0.0-rc.4), [RC3](https://github.com/kageplayer/kageplayer/releases/tag/v1.0.0-rc.3) and [RC2 downloads](https://github.com/kageplayer/kageplayer/releases/tag/v1.0.0-rc.2) remain available.
 
 Kage Player is a free, closed-source video player for Android. Connect to your own **Emby or Jellyfin server** to watch your library. Kage Player includes no media, shows no ads and requires no separate Kage account.
 
 ## Watching on TV or a phone
 
 - Browse with a remote, open a title and return to the same poster.
-- Pin playback information to check frame rate and audio output. Optional experimental 2× interpolation works with compatible SDR video at normal speed and is off by default.
+- Pin playback information to check frame rate and audio output. The chart shows interpolation completion and estimated output fps.
+- Experimental frame interpolation is off by default on new installs. At normal speed, Auto adjusts to your display and playback load. Compatible HDR10+ video uses static HDR10 during interpolation. Turn interpolation off to retain dynamic tone mapping.
 - Resume an episode from Continue Watching.
 - Choose the source, audio track and subtitles together, then press OK once.
 - On an Android phone, swipe through your library in landscape.
