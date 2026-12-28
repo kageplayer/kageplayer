@@ -1,20 +1,25 @@
 ![Kage Player — A free Android player for your own Emby or Jellyfin server](assets/kage-player.png)
 
-**[Kage Player 1.0.0-rc.8](https://github.com/kageplayer/kageplayer/releases/tag/v1.0.0-rc.8)** is the current Android prerelease (build 25).
+**[Kage Player 1.0.0-rc.9](https://github.com/kageplayer/kageplayer/releases/tag/v1.0.0-rc.9)** is the current Android prerelease (build 26).
 
-[Download the signed APK](https://github.com/kageplayer/kageplayer/releases/download/v1.0.0-rc.8/kage-player-v1.0.0-rc.8.apk) · [SHA-256 checksums](https://github.com/kageplayer/kageplayer/releases/download/v1.0.0-rc.8/checksums.txt) · [License notice and written offer](https://github.com/kageplayer/kageplayer/releases/download/v1.0.0-rc.8/NOTICE.txt)
+[Download the signed APK](https://github.com/kageplayer/kageplayer/releases/download/v1.0.0-rc.9/kage-player-v1.0.0-rc.9.apk) · [SHA-256 checksums](https://github.com/kageplayer/kageplayer/releases/download/v1.0.0-rc.9/checksums.txt) · [License notice and written offer](https://github.com/kageplayer/kageplayer/releases/download/v1.0.0-rc.9/NOTICE.txt)
 
-If you watched on another device, check the position in Continue Watching before resuming. Starting from the library may overwrite newer progress. [RC7](https://github.com/kageplayer/kageplayer/releases/tag/v1.0.0-rc.7), [RC6](https://github.com/kageplayer/kageplayer/releases/tag/v1.0.0-rc.6), [RC5](https://github.com/kageplayer/kageplayer/releases/tag/v1.0.0-rc.5), [RC4](https://github.com/kageplayer/kageplayer/releases/tag/v1.0.0-rc.4), [RC3](https://github.com/kageplayer/kageplayer/releases/tag/v1.0.0-rc.3) and [RC2 downloads](https://github.com/kageplayer/kageplayer/releases/tag/v1.0.0-rc.2) remain available.
+**Lower your TV or receiver volume before playing.** PCM playback gain is fixed at 100%. Use the system media volume to adjust the level.
+
+RC9 uses Kage Engine on TV and phones. HDR and Dolby Vision are unsupported. HEVC playback is limited on Android 8 and 9. If you rely on these formats, stay on RC8 for now.
+
+[RC8](https://github.com/kageplayer/kageplayer/releases/tag/v1.0.0-rc.8), [RC7](https://github.com/kageplayer/kageplayer/releases/tag/v1.0.0-rc.7), [RC6](https://github.com/kageplayer/kageplayer/releases/tag/v1.0.0-rc.6), [RC5](https://github.com/kageplayer/kageplayer/releases/tag/v1.0.0-rc.5), [RC4](https://github.com/kageplayer/kageplayer/releases/tag/v1.0.0-rc.4), [RC3](https://github.com/kageplayer/kageplayer/releases/tag/v1.0.0-rc.3) and [RC2 downloads](https://github.com/kageplayer/kageplayer/releases/tag/v1.0.0-rc.2) remain available.
 
 Kage Player is a free, closed-source video player for Android. Connect to your own **Emby or Jellyfin server** to watch your library. Kage Player includes no media, shows no ads and requires no separate Kage account.
 
-RC8 plays embedded subtitles and external tracks from your media server. Online subtitle search and downloads have been removed. Valid original subtitles cached by earlier versions remain available locally.
+RC9 plays embedded subtitles and external tracks from your media server. Online subtitle search and downloads have been removed. Valid original subtitles cached by earlier versions remain available locally.
 
 ## Watching on TV or a phone
 
 - Browse with a remote, open a title and return to the same poster.
 - Pin playback information to check frame rate and audio output. The chart shows interpolation completion and estimated output fps.
-- Experimental frame interpolation is off by default on new installs. At normal speed, Auto adjusts to your display and playback load. Compatible HDR10+ video uses static HDR10 during interpolation. Turn interpolation off to retain dynamic tone mapping.
+- Experimental frame interpolation is off by default on new installs. At normal speed, Auto adjusts to your display and playback load. H.264 High 10 playback disables interpolation.
+- Adjust the five-band EQ, dialogue enhancement and smart volume for PCM playback.
 - Resume an episode from Continue Watching.
 - Choose the source, audio track and subtitles together, then press OK once.
 - On an Android phone, swipe through your library in landscape.
